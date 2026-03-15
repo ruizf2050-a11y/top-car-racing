@@ -1,0 +1,5 @@
+{
+  "name": "Top Car Racing",
+  "description": "A retro arcade racing game inspired by Top Gear with pseudo-3D rendering, opponents, nitro, and fuel management.",
+  "requestFramePermissions": []
+}
